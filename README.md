@@ -1,5 +1,4 @@
 # Pharma-Sales-Performance-Dashboard
-<img width="896" height="448" alt="image" src="https://github.com/user-attachments/assets/13ec6057-8658-4829-b9b4-c9915eab1842" />
 
 
 ## 📌 Project Overview
@@ -32,6 +31,7 @@ Sales are $15.14M against a $17.15M target (88.32%), a shortfall of about $2.0M.
 
 
 ##  🚀 Visuals:
+<img width="896" height="448" alt="image" src="https://github.com/user-attachments/assets/13ec6057-8658-4829-b9b4-c9915eab1842" />
 <img width="902" height="505" alt="Screenshot 2026-12-13 203650" src="https://github.com/user-attachments/assets/5a065324-f025-4f5e-8b0f-404d5374e3ea" />
 <img width="900" height="518" alt="Screenshot 2026-12-13 203824" src="https://github.com/user-attachments/assets/7ba25bf0-7b31-4b56-a0ed-161f689f0403" />
 <img width="906" height="507" alt="Screenshot 2026-12-13 204126" src="https://github.com/user-attachments/assets/c44574d2-aec2-45fe-a0af-79ecdb0c5517" />
