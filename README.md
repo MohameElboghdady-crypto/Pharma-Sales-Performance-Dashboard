@@ -30,6 +30,16 @@ Sales are $15.14M against a $17.15M target (88.32%), a shortfall of about $2.0M.
 
 - **"Sales are at 88% of target and recovering, but with 69% of revenue under 'Shared', the main priority is attributing those accounts to named reps so performance can be managed."**
 
+
+##  🚀 Visuals:
+<img width="910" height="510" alt="Screenshot 2026-12-13 204322" src="https://github.com/user-attachments/assets/aa8a14fc-cf60-4492-adac-ebb94dc730f4" />
+<img width="904" height="510" alt="Screenshot 2026-12-13 204230" src="https://github.com/user-attachments/assets/4cfd4a74-04fd-451e-af5f-e36263feb21d" />
+<img width="906" height="507" alt="Screenshot 2026-12-13 204126" src="https://github.com/user-attachments/assets/a06db7bc-84d7-4df2-bbb3-6bfe27795364" />
+<img width="900" height="518" alt="Screenshot 2026-12-13 203824" src="https://github.com/user-attachments/assets/45237e97-2b61-4e9a-8c68-e944b461512d" />
+<img width="902" height="505" alt="Screenshot 2026-12-13 203650" src="https://github.com/user-attachments/assets/0694292c-b39b-46d0-9ed4-f6dff7791db7" />
+
+
+
  ## 🛠️ Technologies Used
 - **Power BI** for data visualization
 - **Excel/CSV** for data preprocessing
