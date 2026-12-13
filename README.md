@@ -34,3 +34,7 @@ Sales are $15.14M against a $17.15M target (88.32%), a shortfall of about $2.0M.
 - **Power BI** for data visualization
 - **Excel/CSV** for data preprocessing
 -  **DAX** for making measurs
+
+## 👤 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue)](https://www.linkedin.com/in/mohamed-elboghdaddy-2536b1440/)
+👋 Hi, I'm **Mohamed El-Boghdady**, a data analyst passionate about uncovering insights through data visualization. Connect with me on **LinkedIn**!
