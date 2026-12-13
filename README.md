@@ -1,5 +1,6 @@
 # Pharma-Sales-Performance-Dashboard
-<img width="899" height="499" alt="image" src="https://github.com/user-attachments/assets/c387ff9d-8e42-4459-b6a5-a26c2e674612" />
+<img width="896" height="448" alt="image" src="https://github.com/user-attachments/assets/13ec6057-8658-4829-b9b4-c9915eab1842" />
+
 
 ## 📌 Project Overview
 The Pharma Sales Dashboard shows how actual sales compare with targets, tracks growth trends, and explores performance by representative, cluster, and product category to turn data into better decisions.
