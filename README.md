@@ -32,14 +32,10 @@ Sales are $15.14M against a $17.15M target (88.32%), a shortfall of about $2.0M.
 
 
 ##  🚀 Visuals:
-<img width="910" height="510" alt="image" src="https://github.com/user-attachments/assets/f7466f62-cc72-41ff-8108-6243270aa6e3" />
-<img width="900" height="518" alt="Screenshot 2026-12-13 203824" src="https://github.com/user-attachments/assets/3054afff-21fc-47ae-a680-a84d9c645b8e" />
-<img width="906" height="507" alt="Screenshot 2026-12-13 204126" src="https://github.com/user-attachments/assets/3c859a12-c686-4fc1-ab10-ba289d880e2f" />
-<img width="904" height="510" alt="Screenshot 2026-12-13 204230" src="https://github.com/user-attachments/assets/3c4daa40-3fdd-4b6f-900e-a21b6cbfa8b2" />
-
-
-
-
+<img width="902" height="505" alt="Screenshot 2026-12-13 203650" src="https://github.com/user-attachments/assets/5a065324-f025-4f5e-8b0f-404d5374e3ea" />
+<img width="900" height="518" alt="Screenshot 2026-12-13 203824" src="https://github.com/user-attachments/assets/7ba25bf0-7b31-4b56-a0ed-161f689f0403" />
+<img width="906" height="507" alt="Screenshot 2026-12-13 204126" src="https://github.com/user-attachments/assets/c44574d2-aec2-45fe-a0af-79ecdb0c5517" />
+<img width="904" height="510" alt="Screenshot 2026-12-13 204230" src="https://github.com/user-attachments/assets/523d3b6c-d2d1-4c1b-ad98-effea23644e1" />
 
 
  ## 🛠️ Technologies Used
